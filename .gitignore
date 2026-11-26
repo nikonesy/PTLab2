@@ -1,3 +1,19 @@
 __pycache__/
+*.py[cod]
 .DS_Store
 .env
+
+# Виртуальные окружения
+.venv/
+venv/
+tplab2-env/
+
+# База данных SQLite (используется только для локального запуска тестов)
+db.sqlite3
+
+# Собранная статика
+staticfiles/
+
+# IDE
+.idea/
+.vscode/
