@@ -1,15 +1,30 @@
 - model: shop.product
   pk: 1
   fields:
-    name: Стол
-    price: 2000
+    name: Вино красное сухое
+    price: 890
 - model: shop.product
   pk: 2
   fields:
-    name: Стул
-    price: 1000
+    name: Пиво светлое
+    price: 120
 - model: shop.product
   pk: 3
   fields:
-    name: Табурет
-    price: 500
+    name: Водка
+    price: 650
+- model: shop.product
+  pk: 4
+  fields:
+    name: Виски
+    price: 2500
+- model: shop.product
+  pk: 5
+  fields:
+    name: Шампанское
+    price: 700
+- model: shop.product
+  pk: 6
+  fields:
+    name: Ром
+    price: 1800

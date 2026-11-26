@@ -6,17 +6,22 @@
 </head>
 <body>
     <div>
-        <h3>Список</h3>
-        <table>
+        <h1>Магазин алкогольной продукции</h1>
+        <p><a href="/cart/">Корзина</a> — всего единиц товара:
+            <b id="cart-quantity">{{ cart_quantity }}</b></p>
+        <h3>Список товаров</h3>
+        <table border="1" cellpadding="5">
             <tr>
                 <td><p>Наименование</p></td>
                 <td><p>Цена</p></td>
+                <td></td>
                 <td></td>
             </tr>
             {% for p in products %}
                 <tr>
                     <td><p>{{ p.name }}</p></td>
                     <td><p>{{ p.price }}</p></td>
+                    <td><p><a href="/cart/add/{{ p.id }}">В корзину</a></p></td>
                     <td><p><a href="/buy/{{ p.id }}">Купить</a></p></td>
                 </tr>
             {% endfor %}
